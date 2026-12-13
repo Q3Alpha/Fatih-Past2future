@@ -272,3 +272,13 @@ h3{font-size:1.5rem;margin-bottom:.6rem}
   padding: 0.2em 0.6em;
   border-radius: 999px;
 }
+
+s {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  opacity: 0.55;
+}
+.newdate {
+  color: var(--gold);
+  font-weight: 700;
+}
